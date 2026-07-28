@@ -1,0 +1,12 @@
+class Produto:
+    def __init__(self, codigo_barra, nome, unidade_medida, preco_unidade, categoria):
+        self.codigo_barra = codigo_barra
+        self.nome = nome
+        self.unidade_medida = unidade_medida
+        self.preco_unidade = preco_unidade
+        self.categoria= categoria
+
+produto1 = Produto("1312421", "farinha", "kg", "23R$", "doce")
+
+
+print(produto1.nome)
